@@ -17,6 +17,7 @@ import FAQs from './pages/FAQs';
 import Repo from './pages/repo/index';
 import RepoUpload from './pages/repo/upload';
 import Admin from './pages/admin';
+import NotFound from './pages/404';
 
 ReactDOM.createRoot(document.getElementById('root') as HTMLElement).render(
   <React.StrictMode>
@@ -30,6 +31,7 @@ ReactDOM.createRoot(document.getElementById('root') as HTMLElement).render(
         <Route path="/repo" element={<Repo />} />
         <Route path="/repo/upload" element={<RepoUpload />} />
         <Route path="/admin" element={<Admin />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
     </BrowserRouter>
   </React.StrictMode>,
